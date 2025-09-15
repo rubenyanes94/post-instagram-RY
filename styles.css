@@ -1,0 +1,61 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: lightgrey;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+.instagram-post {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: 20px auto;
+    justify-content: space-between;
+
+}
+
+.post-header {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    padding: 3px;
+}
+
+.username {
+    font-weight: bold;
+    margin-left: 10px;
+    align-self: center;
+    font-size: 14px;
+}
+
+.number {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    color: #555;
+}
+img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.post-footer {
+    padding: 10px;
+    font-size: 10px;
+}
+
+.post-1 ,.post-2, .post-3, .post-4 {
+    background-color: white;
+    margin-bottom: 15px;
+}
